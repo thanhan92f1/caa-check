@@ -14,8 +14,9 @@ Thanks for your interest in caa-check.
 * Use documentation names and addresses in examples and tests:
   `example.com`, `example.net`, `example.org`, `.test`, and the IP ranges
   from RFC 5737 and RFC 3849.
-* Changes to the built-in CA identifier table should link to the CA's
-  documentation (CP/CPS or support article).
+* Do not edit `src/caa_check/data/ccadb_caa_identifiers.json` by hand: it is
+  generated from the CCADB by `python -m caa_check.ccadb` (see README). Short
+  `--ca` names in `CA_ALIASES` must reference CCADB organization names.
 
 ## Development
 

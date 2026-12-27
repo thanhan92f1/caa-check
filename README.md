@@ -24,11 +24,11 @@ else's policy are easy to miss when reading `dig` output.
 Python 3.10 or newer. The only dependency is [dnspython](https://www.dnspython.org/).
 
 ```sh
-pip install "caa-check @ git+https://github.com/thanhan92f1/caa-check@v0.1.0"
+pip install "caa-check @ git+https://github.com/thanhan92f1/caa-check@v0.1.1"
 ```
 
 Every [release](https://github.com/thanhan92f1/caa-check/releases) also
-ships a wheel, an sdist and a self-contained zipapp (`python caa-check-0.1.0.pyz
+ships a wheel, an sdist and a self-contained zipapp (`python caa-check-0.1.1.pyz
 --help`), with a `SHA256SUMS` file. The package is not published on PyPI.
 
 ## Usage
@@ -37,7 +37,7 @@ ships a wheel, an sdist and a self-contained zipapp (`python caa-check-0.1.0.pyz
 caa-check check NAME [--ca ID]... [--wildcard] [--account-uri URI] [--method M]
 caa-check lint NAME [--wildcard] [--zone FILE] [--strict]
 caa-check explain [FILE] [--name NAME] [--ca ID]... [--lint]
-caa-check cas
+caa-check cas [--all]
 ```
 
 Common options: `--format text|json`, `--known-tag TAG` (see "Critical
@@ -45,10 +45,36 @@ flag" below); `check` and `lint` also take `--nameserver IP` (repeatable)
 and `--timeout SECONDS`.
 
 `--ca` takes a CAA identifier (`letsencrypt.org`, `sectigo.com`,
-`digicert.com`, `pki.goog`...) or a built-in CA name (`letsencrypt`,
-`sectigo`, `digicert`, `google`...), which expands to all identifiers that
-CA recognizes. Repeat it to combine identifiers. `caa-check cas` lists the
-built-in table.
+`digicert.com`, `pki.goog`...), a short CA name (`letsencrypt`, `sectigo`,
+`digicert`, `google`...) or an exact CCADB organization name
+(`"Internet Security Research Group"`); names expand to all identifiers
+listed for that CA. Repeat `--ca` to combine identifiers. `caa-check cas`
+lists the short names, `caa-check cas --all` every CCADB organization.
+
+### Where the CA identifiers come from
+
+The identifier table (`src/caa_check/data/ccadb_caa_identifiers.json`) is
+generated from the [CCADB](https://www.ccadb.org/resources) report
+"List of CAA Identifiers"
+(<https://ccadb.my.salesforce-sites.com/ccadb/AllCAAIdentifiersReportCSVV2>),
+which lists the "Recognized CAA Domains" of every intermediate certificate
+disclosed to the Common CA Database. Domains are grouped by the
+organization (`O=`) of the certificate subject. The bundled snapshot was
+retrieved on **2026-12-27** (the `retrieved` field in the file is the date
+the data last changed; `caa-check cas` prints it).
+
+Short names map to hand-picked CCADB organizations (`CA_ALIASES` in
+`src/caa_check/cas.py`); the tests check that every one of them exists in the
+data. The [Refresh CAA identifiers](.github/workflows/refresh-caa-ids.yml)
+workflow regenerates the file monthly or on demand (`gh workflow run
+refresh-caa-ids.yml`). When the data changed it pushes the branch
+`data/caa-ids-YYYYMM` and opens an issue with a compare link; it never opens
+or approves pull requests itself. To regenerate locally:
+
+```sh
+curl -sSfL -o ccadb.csv https://ccadb.my.salesforce-sites.com/ccadb/AllCAAIdentifiersReportCSVV2
+python -m caa_check.ccadb ccadb.csv src/caa_check/data/ccadb_caa_identifiers.json
+```
 
 ### Live check
 
@@ -117,7 +143,7 @@ caa-check lint example.com --zone examples/example.zone --format json
 | `invalid-validationmethods` | error | `validationmethods` is not a comma-separated list of labels |
 | `iodef-invalid` | error/warning | `iodef` value is not a URL, or `mailto:` without an address |
 | `wildcard-forbidden` | error | a wildcard is needed (`--wildcard` or `*.NAME`) but no CA may issue one |
-| `issuer-typo` | warning | issuer is close to a known CA identifier (`letsencrpyt.org`, `letsencrypt.com`, `pki.google.com`) |
+| `issuer-typo` | warning | issuer is close to a CCADB-listed CA identifier (`letsencrpyt.org`, `letsencrypt.com`, `pki.google.com`) |
 | `tag-typo` | warning | unknown tag close to `issue`/`issuewild`/`iodef` |
 | `unknown-tag` | warning | unknown, non-critical tag: ignored by CAs |
 | `reserved-flags` | warning | flag bits other than 128 are set |
@@ -131,7 +157,7 @@ caa-check lint example.com --zone examples/example.zone --format json
 | `missing-iodef` | info | no `iodef` property |
 | `issuewild-absent` | info | no `issuewild`: wildcards follow `issue` |
 | `issuance-forbidden` | info | no `issue` property names a CA |
-| `unknown-issuer` | info | issuer not in the built-in list (the list may be stale) |
+| `unknown-issuer` | info | issuer not in the CCADB snapshot (it may be stale) |
 | `unknown-parameter` | info | CA-specific parameter, not evaluated |
 | `tag-case` | info | tag not in lower case |
 | `inherited` | info | the relevant RRset belongs to an ancestor |
@@ -194,10 +220,10 @@ itself, so point `--nameserver` at a validating resolver you trust.
 
 ## Limitations
 
-* The built-in list of CA identifiers is compiled from public CA
-  documentation and **may be stale or incomplete**. It is used for `--ca`
-  shortcuts and typo detection only; always confirm a CA's identifiers in
-  its current CP/CPS.
+* The CA identifier table is a dated snapshot of the CCADB report and
+  **may be stale**: CAs add identifiers, and the report only covers CAs that
+  disclose to the CCADB. It is used for `--ca` names and typo detection
+  only; always confirm a CA's identifiers in its current CP/CPS.
 * CAs may apply extra policies on top of CAA (CA-specific parameters, account
   bindings, internal blocklists, rate limits, their own treatment of lookup
   failures). An "allowed" verdict means CAA does not stand in the way, not

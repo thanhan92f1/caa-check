@@ -1,0 +1,4629 @@
+{
+ "source": "https://ccadb.my.salesforce-sites.com/ccadb/AllCAAIdentifiersReportCSVV2",
+ "retrieved": "2026-12-27",
+ "organizations": {
+  ".NET Foundation": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "3CX": [
+   "ssl.com"
+  ],
+  "3S2N Sp. z o.o.": [
+   "certum.eu",
+   "certum.pl"
+  ],
+  "AC CAMERFIRMA S.A.": [
+   "camerfirma.com"
+  ],
+  "AC Camerfirma S.A.": [
+   "camerfirma.com"
+  ],
+  "ACCV": [
+   "accv.es"
+  ],
+  "ANF Autoridad de Certificacion": [
+   "anf.es"
+  ],
+  "AS Sertifitseerimiskeskus": [
+   "skidsolutions.eu"
+  ],
+  "ATT Services Inc": [
+   "globalsign.com"
+  ],
+  "AbbVie, Inc.": [
+   "globalsign.com"
+  ],
+  "Abbott Laboratories Inc.": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Abion AB": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Abitab S.A.": [
+   "certum.eu",
+   "certum.pl"
+  ],
+  "Absa Bank Limited": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Absa Group Limited": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Academy of Athens": [
+   "harica.gr"
+  ],
+  "Accenture Federal Services LLC": [
+   "globalsign.com"
+  ],
+  "Actalis S.p.A.": [
+   "actalis.it"
+  ],
+  "Adacom S.A.": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Adobe Inc": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Advanced Technology and Cyber Security Company (sirar by stc)": [
+   "ssl.gov.sa"
+  ],
+  "Aetna Inc": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "AffirmTrust": [
+   "affirmtrust.com",
+   "entrust.net"
+  ],
+  "Agence Nationale de Certification Electronique": [
+   "tuntrust.tn"
+  ],
+  "Agencia Catalana de Certificacio (NIF Q-0801176-I)": [
+   "aoc.cat"
+  ],
+  "Agency for the Cooperation of Energy Regulators": [
+   "harica.gr"
+  ],
+  "Agenzia per l'Italia Digitale": [
+   "actalis.it"
+  ],
+  "Alcon Vision, LLC": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Alibaba Cloud Computing Ltd.": [
+   "globalsign.com"
+  ],
+  "Aliyun Computing Co, Ltd.": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Alpiro s.r.o.": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Amazon": [
+   "amazon.com",
+   "amazonaws.com",
+   "amazonaws.eu",
+   "amazontrust.com",
+   "amazontrustservices.eu",
+   "amznts.eu",
+   "aws.amazon.com",
+   "awstrust.com"
+  ],
+  "Anhui Spider Information Technology Co., Ltd.": [
+   "certum.eu",
+   "certum.pl"
+  ],
+  "Anson Network Limited": [
+   "ssl.com"
+  ],
+  "Antares-NetlogiX Netzwerkberatung GmbH": [
+   "globaltrust.eu"
+  ],
+  "Apple Inc.": [
+   "1and1.digitalcertvalidation.com",
+   "affirmtrust.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "entrust.net",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "pki.apple.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "sectigo.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "trust-provider.com",
+   "usertrust.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Aristotle University of Thessaloniki": [
+   "harica.gr"
+  ],
+  "Asseco Data Systems S.A.": [
+   "certum.eu",
+   "certum.pl"
+  ],
+  "Atos Secure Digital GmbH": [
+   "atos.net",
+   "pki.eviden.com"
+  ],
+  "Attorney Generals Department": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Automation Security Technology Ltd.": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "AutonTrust PTE. LTD.": [
+   "certum.eu",
+   "certum.pl"
+  ],
+  "Avalanche Cloud Corporation": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Avaya Inc": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "BEIJING CERTIFICATE AUTHORITY": [
+   "bjca.cn"
+  ],
+  "Baidu, Inc.": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Banco Votorantim S.A.": [
+   "globalsign.com"
+  ],
+  "Baud Telecom Company": [
+   "ssl.gov.sa"
+  ],
+  "Bechtel Corporation": [
+   "globalsign.com"
+  ],
+  "Bechtel Global Corporation": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Beijing Certificate Authority Co., Ltd.": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Beijing Xinchacha Credit Management Co., Ltd.": [
+   "affirmtrust.com",
+   "certum.eu",
+   "certum.pl",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Beijing Zhongyu Yongxin Network Technology Co., Ltd.": [
+   "certum.eu",
+   "certum.pl"
+  ],
+  "Belgian Mobile ID": [
+   "globalsign.com"
+  ],
+  "Berner Kantonalbank AG": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "BitCert": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Bloomberg LP": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "British Telecommunications Public Limited Company": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "British Telecommunications plc": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Brown Brothers Harriman & Co.": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "CAMERFIRMA COLOMBIA SAS": [
+   "camerfirma.com"
+  ],
+  "CAMERFIRMA PERÚ S.A.C.": [
+   "camerfirma.com"
+  ],
+  "CERTDATA SERVICOS DE INFORMACAO LTDA": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "CERTICAMARA S.A": [
+   "certicamara.com"
+  ],
+  "CERTSIGN SA": [
+   "certsign.ro"
+  ],
+  "CIA DE PROCESSAMENTO DE DADOS DO ESTADO DE SAO PAULO - PRODESP": [
+   "globalsign.com"
+  ],
+  "CLOUDFLARE, INC.": [
+   "ssl.com"
+  ],
+  "COMODO CA Limited": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "COMPANHIA BRASILEIRA DE METALURGIA E MINERACAO": [
+   "globalsign.com"
+  ],
+  "CONSORCI ADMINISTRACIO OBERTA DE CATALUNYA": [
+   "aoc.cat"
+  ],
+  "CRB Group, Inc.": [
+   "globalsign.com"
+  ],
+  "CentralNic Luxembourg Sàrl": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Centre Testing International Group Co., Ltd.": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "CerSign Technology Limited": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "CertCenter AG": [
+   "1and1.digitalcertvalidation.com",
+   "affirmtrust.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "entrust.net",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "sectigo.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "trust-provider.com",
+   "usertrust.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "CertCloud Pte. Ltd.": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "trustasia.com",
+   "usertrust.com"
+  ],
+  "Certainly": [
+   "certainly.com"
+  ],
+  "Certera": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Certera LLC": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Certinomis": [
+   "www.certinomis.com",
+   "www.certinomis.fr"
+  ],
+  "China Financial Certification Authority": [
+   "certum.eu",
+   "certum.pl",
+   "cfca.com.cn"
+  ],
+  "China Telecom Cybersecurity Technology Co.,Ltd.": [
+   "sheca.com"
+  ],
+  "China Unicom Intelligent Security Technology Co., Ltd": [
+   "trustasia.com"
+  ],
+  "Chunghwa Telecom Co., Ltd.": [
+   "eca.hinet.net",
+   "epki.com.tw",
+   "globalsign.com",
+   "pki.hinet.net",
+   "publicca.hinet.net",
+   "tls.hinet.net"
+  ],
+  "Cisco Systems": [
+   "cisco.com"
+  ],
+  "City of New York": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Clayco, Inc.": [
+   "globalsign.com"
+  ],
+  "CloudSecure Corporation": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Cloudflare, Inc.": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "ComSign Ltd.": [
+   "comsign.co.il",
+   "comsign.co.uk",
+   "comsigneurope.com"
+  ],
+  "Comcast Corporation": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "CommScope": [
+   "pkiworks.com"
+  ],
+  "Common Securitization Solutions LLC": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Comodo Japan, Inc.": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Comsign Ltd.": [
+   "comsign.co.il",
+   "comsign.co.uk",
+   "comsigneurope.com"
+  ],
+  "Corporation Service Company": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "CrowdStrike Inc.": [
+   "globalsign.com",
+   "identrust.com",
+   "www.identrust.com"
+  ],
+  "CrowdStrike, Inc.": [
+   "1and1.digitalcertvalidation.com",
+   "affirmtrust.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "entrust.net",
+   "geotrust.com",
+   "globalsign.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "sectigo.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "trust-provider.com",
+   "usertrust.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Cybertrust Japan Co., Ltd.": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.co.jp",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Cybertrust Japan Co.,Ltd.": [
+   "cybertrust.co.jp",
+   "cybertrust.ne.jp"
+  ],
+  "D-Trust GmbH": [
+   "d-trust.de",
+   "d-trust.net",
+   "dtrust.de"
+  ],
+  "DHIMYOTIS": [
+   "certigna.com",
+   "certigna.fr"
+  ],
+  "DNEncrypt, Inc": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "DNSPod, Inc.": [
+   "1and1.digitalcertvalidation.com",
+   "affirmtrust.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "entrust.net",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "sectigo.com",
+   "sheca.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "trust-provider.com",
+   "trustasia.com",
+   "usertrust.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "DSIGNER, SOCIEDAD ANÓNIMA": [
+   "globalsign.com"
+  ],
+  "Daiichi Sankyo Europe GmbH": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "DarkMatter LLC": [
+   "darkmatter.ae"
+  ],
+  "Department for Work & Pensions": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Deutsche Kreditbank AG": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Deutsche Post AG": [
+   "globalsign.com"
+  ],
+  "Deutsche Telekom AG": [
+   "dfn.de",
+   "pki.dfn.de",
+   "telesec.de"
+  ],
+  "Deutsche Telekom Security GmbH": [
+   "dfn.de",
+   "pki.dfn.de",
+   "telesec.de"
+  ],
+  "Deutscher Bundestag": [
+   "dfn.de",
+   "globaltrust.eu",
+   "pki.dfn.de",
+   "telesec.de"
+  ],
+  "DexKo Global Inc.": [
+   "globalsign.com"
+  ],
+  "Digi- ja vaestotietovirasto CA": [
+   "dvv.fi",
+   "fineid.fi"
+  ],
+  "Digi- ja väestötietovirasto": [
+   "dvv.fi",
+   "fineid.fi"
+  ],
+  "DigiCert  Inc": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "DigiCert Deutschland GmbH": [
+   "digicert.com"
+  ],
+  "DigiCert Europe Belgium B.V.": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "DigiCert Europe Netherlands B.V.": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "DigiCert Grid": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "DigiCert Inc": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "DigiCert Inc.": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "DigiCert Ireland Limited": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "DigiCert Japan G.K.": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "DigiCert Switzerland AG": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "DigiCert, Inc": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "DigiCert, Inc.": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Digital Trust L.L.C.": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "DigitalSign - Certificadora Digital SA": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "DigitalTrust L.L.C.": [
+   "darkmatter.ae"
+  ],
+  "Disig a.s.": [
+   "disig.sk"
+  ],
+  "Domain The Net Technologies Ltd": [
+   "ssl.com"
+  ],
+  "E-SAFER CONSULTORIA EM TECNOLOGIA DA INFORMACAO LTDA": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "E-SAFER CYBERSECURITY": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "E-TUGRA EBG BILISIM TEKNOLOJILERI VE HIZMETLERI ANONIM SIRKETI": [
+   "ssl.com"
+  ],
+  "E-Tugra EBG A.S.": [
+   "e-tugra.com",
+   "e-tugra.com.tr",
+   "etugra.com",
+   "etugra.com.tr"
+  ],
+  "EDICOM CAPITAL SL": [
+   "edicomgroup.com"
+  ],
+  "EUNETIC GmbH": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Electronic Certification Accreditation Council": [
+   "ecac.pki.gov.pk"
+  ],
+  "Electronic Transactions Development Agency": [
+   "nrca.go.th"
+  ],
+  "EnVers Group SIA": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "certum.eu",
+   "certum.pl",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Energie-Control Austria": [
+   "globaltrust.eu"
+  ],
+  "Ensured B.V.": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Entrust": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Entrust EU, S.L.": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Entrust Limited": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Entrust, Inc.": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Ericsson AB": [
+   "acme.trust.telia.com",
+   "telia.com",
+   "telia.fi",
+   "telia.se",
+   "trust.telia.com"
+  ],
+  "Ernst & Young LLP": [
+   "globalsign.com"
+  ],
+  "European GNSS Agency (GSA)": [
+   "globalsign.com"
+  ],
+  "European Labour Authority": [
+   "globalsign.com"
+  ],
+  "European Union Agency for the Space Programme (EUSPA)": [
+   "globalsign.com"
+  ],
+  "European Union Drug Agency": [
+   "globalsign.com"
+  ],
+  "Everything Legal, LLC": [
+   "ssl.com"
+  ],
+  "Eviden Germany GmbH": [
+   "atos.net",
+   "pki.eviden.com"
+  ],
+  "FAA": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "FIFCO": [
+   "globalsign.com"
+  ],
+  "FNMT-RCM": [
+   "fnmt.es"
+  ],
+  "FUJIFILM": [
+   "secomtrust.net"
+  ],
+  "Fannie Mae": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "FedEx Corporation": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Fidelity National Information Services, Inc.": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Firmaprofesional S.A.": [
+   "firmaprofesional.com"
+  ],
+  "Firmaprofesional SA": [
+   "firmaprofesional.com"
+  ],
+  "Fraunhofer": [
+   "dfn.de",
+   "pki.dfn.de",
+   "telesec.de"
+  ],
+  "Freistaat Bayern": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Fresenius Kabi AG": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Fuji Xerox Businessforce Pty. Limited": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "GE Aerospace": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "GEANT Vereniging": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "GMO GlobalSign K.K.": [
+   "globalsign.com"
+  ],
+  "GMO GlobalSign, Inc.": [
+   "globalsign.com"
+  ],
+  "GROB-WERKE GmbH und Co. KG": [
+   "globalsign.com"
+  ],
+  "Gandi": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Gandi SAS": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Gehirn Inc.": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "General Electric Company": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Genious Communications": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "GeoSSL": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "GeoSSL, Inc.": [
+   "certum.eu",
+   "certum.pl"
+  ],
+  "GeoTrust Inc.": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Giesecke+Devrient GmbH": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Global Digital Cybersecurity Authority Co., Ltd.": [
+   "certum.eu",
+   "certum.pl",
+   "gdca.com.cn"
+  ],
+  "Global Digital Inc.": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "GlobalSign": [
+   "globalsign.com"
+  ],
+  "GlobalSign nv-sa": [
+   "globalsign.com"
+  ],
+  "GoDaddy Inc.": [
+   "godaddy.com",
+   "starfieldtech.com"
+  ],
+  "GoDaddy.com": [
+   "godaddy.com",
+   "starfieldtech.com"
+  ],
+  "GoDaddy.com, Inc.": [
+   "godaddy.com",
+   "starfieldtech.com"
+  ],
+  "GoDaddy.com, LLC": [
+   "godaddy.com",
+   "starfieldtech.com"
+  ],
+  "GoGetSSL": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Google Trust Services": [
+   "pki.goog"
+  ],
+  "Google Trust Services LLC": [
+   "globalsign.com"
+  ],
+  "Government Root Certification Authority": [
+   "gca.nat.gov.tw"
+  ],
+  "Government of the District of Columbia": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Greek Research and Technology Network": [
+   "harica.gr"
+  ],
+  "Greek Universities Network (GUnet)": [
+   "harica.gr"
+  ],
+  "Guizhou Electronic Certification Technology Co., Ltd.": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "HEALTH GORILLA, INC.": [
+   "ssl.com"
+  ],
+  "Hao Quang Viet Software Company Limited": [
+   "ssl.com"
+  ],
+  "Hellenic Academic and Research Institutions CA": [
+   "harica.gr"
+  ],
+  "Hellenic Academic and Research Institutions Cert. Authority": [
+   "harica.gr"
+  ],
+  "Henan Fierce Fire Network Technology Co., Ltd.": [
+   "certum.eu",
+   "certum.pl"
+  ],
+  "Henkel AG & Co. KGaA": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Hewlett Packard Enterprise Company": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Hitachi Energy Ltd": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Honeywell International Inc.": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Hong Kong Internet Registration Corporation Limited": [
+   "dcert.org.hk",
+   "hkca.hk"
+  ],
+  "Hongkong Post": [
+   "ecert.gov.hk",
+   "globalsign.com",
+   "hongkongpost.gov.hk"
+  ],
+  "Hostpoint AG": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "IKARUS Security GmbH": [
+   "certum.eu",
+   "certum.pl"
+  ],
+  "IKARUS Security Software GmbH": [
+   "certum.eu",
+   "certum.pl"
+  ],
+  "INSTITUTE FOR DEVELOPMENT AND RESEARCH IN BANKING TECHNOLOGY": [
+   "cca.gov.in"
+  ],
+  "INTEGRITY Security Services LLC": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "ISA": [
+   "comsign.co.il",
+   "comsign.co.uk",
+   "comsigneurope.com"
+  ],
+  "ISRG": [
+   "letsencrypt.org"
+  ],
+  "ISTEC": [
+   "accv.es"
+  ],
+  "ITSO LTD": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "ITsMine LTD": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "IZENPE S.A.": [
+   "izenpe.com",
+   "izenpe.eus"
+  ],
+  "IdenTrust": [
+   "identrust.com",
+   "www.identrust.com"
+  ],
+  "Imprivata, Inc.": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "InComm Agent Solutions Inc": [
+   "globalsign.com"
+  ],
+  "InCommon, LLC": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "International Business Machines Corporation": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Internet Security Research Group": [
+   "letsencrypt.org"
+  ],
+  "Internet Thailand Public Company Limited": [
+   "nrca.go.th"
+  ],
+  "Internet2": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "emsign.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Isimtescil Bilisim A.S.": [
+   "ssl.com"
+  ],
+  "Izenpe": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "JIPDEC": [
+   "globalsign.com"
+  ],
+  "Japan Registry Services Co., Ltd.": [
+   "acme.jprs.jp",
+   "jprs.jp"
+  ],
+  "Johns Hopkins Aramco Healthcare": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "JoySSL Limited": [
+   "affirmtrust.com",
+   "certum.eu",
+   "certum.pl",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "sheca.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "K Software LLC": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "KEYSEC LTDA": [
+   "globalsign.com"
+  ],
+  "KICA": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "KMS Solutions, LLC": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Kainos Software Ltd": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Karlsruhe Institute of Technology": [
+   "dfn.de",
+   "pki.dfn.de",
+   "telesec.de"
+  ],
+  "Key-Systems GmbH": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Kingnet Information Technology Co., Ltd.": [
+   "certum.eu",
+   "certum.pl"
+  ],
+  "Krajowa Izba Rozliczeniowa S.A.": [
+   "elektronicznypodpis.pl"
+  ],
+  "Kyndryl, Inc.": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "LATSSL (Intradigital Soluciones Tecnologicas S. de R.L. de C.V)": [
+   "ssl.com"
+  ],
+  "LAW Trusted Third Party Services PTY Ltd.": [
+   "none"
+  ],
+  "LAWtrust": [
+   "none"
+  ],
+  "LEXAGLE PTE. LTD.": [
+   "ssl.com"
+  ],
+  "LGV-Frischgemüse Wien reg. Gen.m.b.H.": [
+   "globaltrust.eu"
+  ],
+  "LH.pl Sp. z o.o.": [
+   "certum.eu",
+   "certum.pl"
+  ],
+  "LMAX Limited": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "LVA GmbH": [
+   "globaltrust.eu"
+  ],
+  "Legacy Technologies GmbH": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Leocert LLC": [
+   "ssl.com"
+  ],
+  "Let's Encrypt": [
+   "letsencrypt.org"
+  ],
+  "Lidl & Kaufland Asia Pte. Limited": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "LinQuest Corporation": [
+   "globalsign.com"
+  ],
+  "Lunik2 Marketing Services GmbH": [
+   "globaltrust.eu"
+  ],
+  "M.H. Alshaya Co. WLL": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "MSC Trustgate.com Sdn. Bhd.": [
+   "certum.eu",
+   "certum.pl",
+   "msctrustgate.com"
+  ],
+  "MULTICERT - Serviços de Certificação Electrónica S.A.": [
+   "multicert.com"
+  ],
+  "MarketWare - Soluções para Mercados Digitais, Lda.": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "MarketWare - Soluções para Mercados Digitais, Lda.": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Max-Planck-Gesellschaft": [
+   "dfn.de",
+   "pki.dfn.de",
+   "telesec.de"
+  ],
+  "McAfee, Inc.": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "McAfee, LLC": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Meraki LLC": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Microsec Ltd.": [
+   "e-szigno.hu"
+  ],
+  "Microsoft Corporation": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "microsoft.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Ministerio da Defesa": [
+   "globalsign.com"
+  ],
+  "Ministry of the Interior and Safety": [
+   "ssl.gpki.go.kr"
+  ],
+  "Mitsubishi Electric Information Network Corporation": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Monte Titoli S.P.A.": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "NAVER Cloud Trust Services Corp.": [
+   "navercloudtrust.com"
+  ],
+  "NBCUNIVERSAL MEDIA, LLC": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "NBN Co Limited": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "NCC Group": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "NETLOCK Kft.": [
+   "netlock.com",
+   "netlock.eu",
+   "netlock.hu",
+   "netlock.net"
+  ],
+  "NETLOCK Ltd.": [
+   "netlock.com",
+   "netlock.eu",
+   "netlock.hu",
+   "netlock.net"
+  ],
+  "NYA LABS LLC": [
+   "certum.eu",
+   "certum.pl"
+  ],
+  "Namirial S.p.A": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "National Agency for Information and Communication Technologies": [
+   "certum.eu",
+   "certum.pl"
+  ],
+  "National Center for Digital Certification": [
+   "ssl.gov.sa"
+  ],
+  "National Geospatial-Intelligence Agency": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "National Information Center": [
+   "ssl.gov.sa"
+  ],
+  "National Infrastructures for Research and Technology": [
+   "harica.gr"
+  ],
+  "National Telecom Public Company Limited": [
+   "nrca.go.th"
+  ],
+  "National University of Singapore": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Nedbank Limited": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "NetLock Kft.": [
+   "netlock.com",
+   "netlock.eu",
+   "netlock.hu",
+   "netlock.net"
+  ],
+  "NetLock Ltd.": [
+   "netlock.com",
+   "netlock.eu",
+   "netlock.hu",
+   "netlock.net"
+  ],
+  "Netflix, Inc.": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Network Solutions L.L.C.": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "networksolutions.com",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com",
+   "web.com"
+  ],
+  "Network Solutions, LLC": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Nijimo K.K.": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Nijimo, Inc.": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Noblis, Inc.": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "NtangledState Inc.": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "OCLC, Inc.": [
+   "ssl.com"
+  ],
+  "OISTE Foundation": [
+   "certifyid.com",
+   "hightrusted.com",
+   "oiste.org",
+   "wisekey.com"
+  ],
+  "OSRAM Continental GmbH": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Omit Security, Inc": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Ondokuzon Yazilim AS": [
+   "certum.eu",
+   "certum.pl"
+  ],
+  "One Sign Pte. Ltd.": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Open Access Technology International Inc": [
+   "oaticerts.com"
+  ],
+  "OpenTrust": [
+   "docusign.fr"
+  ],
+  "Oracle Corporation": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Orange": [
+   "docusign.fr"
+  ],
+  "Osterreichischer Rundfunk": [
+   "globalsign.com"
+  ],
+  "Oxford Nanopore Technologies Ltd": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "PKI(Chongqing) Limited": [
+   "sheca.com"
+  ],
+  "PSW GROUP GmbH & Co. KG": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Pardazeshgaran Shahr Hooshmand Yekta Co.": [
+   "certum.eu",
+   "certum.pl"
+  ],
+  "PerfectSSL": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Positiwise Software LLC": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Prodrive Technologies B.V.": [
+   "globalsign.com"
+  ],
+  "Proof.com": [
+   "ssl.com"
+  ],
+  "Qatar Rail": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "QiaoKr Corporation Limited": [
+   "certum.eu",
+   "certum.pl"
+  ],
+  "Qihoo 360 Technology Limited": [
+   "wosign.com"
+  ],
+  "QuoVadis Limited": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "QuoVadis TrustLink Schweiz AG": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "QuoVadis Trustlink B.V.": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "QuoVadis Trustlink BVBA": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "QuoVadis Trustlink Deutschland GmbH": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "QuoVadis Trustlink Schweiz AG": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Quálitas Compañía de Seguros S.A. de C.V.": [
+   "globalsign.com"
+  ],
+  "REDE NACIONAL DE ENSINO E PESQUISA - RNP": [
+   "globalsign.com"
+  ],
+  "RWE AG": [
+   "globalsign.com"
+  ],
+  "Real Time Technologies, Inc.": [
+   "globalsign.com"
+  ],
+  "Repower AG": [
+   "globaltrust.eu"
+  ],
+  "Riksgälden": [
+   "globalsign.com"
+  ],
+  "Riverbed Technology, Inc.": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Rohöl-Aufsuchungs Aktiengesellschaft": [
+   "globaltrust.eu"
+  ],
+  "Root Networks, LLC": [
+   "certum.eu",
+   "certum.pl"
+  ],
+  "Ruhr-Universitaet Bochum": [
+   "dfn.de",
+   "pki.dfn.de",
+   "telesec.de"
+  ],
+  "SAIC": [
+   "identrust.com",
+   "www.identrust.com"
+  ],
+  "SECOM Trust Systems CO.,LTD.": [
+   "secomtrust.net"
+  ],
+  "SECOM Trust Systems Co., Ltd.": [
+   "secomtrust.net"
+  ],
+  "SERVICO FEDERAL DE PROCESSAMENTO DE DADOS (SERPRO)": [
+   "globalsign.com"
+  ],
+  "SIGNE S.A.": [
+   "firmaprofesional.com"
+  ],
+  "SNAP Consulting GmbH": [
+   "globaltrust.eu"
+  ],
+  "SOLUTI - SOLUCOES EM NEGOCIOS INTELIGENTES S/A": [
+   "globalsign.com"
+  ],
+  "SRI International": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "SSL Corp": [
+   "ssl.com"
+  ],
+  "SSL Corporation": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "ssl.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "SSL Limited": [
+   "certum.eu",
+   "certum.pl"
+  ],
+  "SSL2BUY EMEA LLC": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "SSLCom Group ltd.": [
+   "almostfreessl.com",
+   "sslcomgroup.com"
+  ],
+  "SSLs.com": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "SSLs.com (Namecheap, Inc.)": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "STCS": [
+   "ssl.gov.sa"
+  ],
+  "STMicroelectronics International N.V.": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "STRATO AG": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "SWIFT SC": [
+   "globalsign.com"
+  ],
+  "SafeToOpen Ltd": [
+   "ssl.com"
+  ],
+  "Saudi Basic Industries Corporation (SABIC)": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Saudi Telecom Company": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Sectigo (Europe) SL": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Sectigo Limited": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "ssl.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Shaanxi Digital Certificate Authority": [
+   "sheca.com"
+  ],
+  "Shanghai Huandu Info Tech Co. Ltd.": [
+   "sheca.com"
+  ],
+  "Shanghai Ping An Credit Reference Company Limited": [
+   "certum.eu",
+   "certum.pl"
+  ],
+  "Shell Information Technology International BV": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Shenzhen Digital Certificate Authority Center Co., Ltd": [
+   "certum.eu",
+   "certum.pl"
+  ],
+  "Shenzhen Yamu Security Technology Co., Ltd.": [
+   "sheca.com"
+  ],
+  "Shoper S.A.": [
+   "certum.eu",
+   "certum.pl"
+  ],
+  "Siemens": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Signit for Information Systems Technology": [
+   "ssl.gov.sa"
+  ],
+  "Site Blindado S.A.": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Soft and Net Solutions SAC": [
+   "emsign.com"
+  ],
+  "Solenis LLC": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Soluciones Corporativas IP SL": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Soluciones Corporativas IP, SL": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Soluti": [
+   "solutissl.com"
+  ],
+  "Sooma.com Web Services Lda": [
+   "certum.eu",
+   "certum.pl"
+  ],
+  "Spirit AeroSystems, Inc.": [
+   "globalsign.com"
+  ],
+  "Staclar, Inc.": [
+   "ssl.com"
+  ],
+  "Starfield Technologies": [
+   "godaddy.com",
+   "starfieldtech.com"
+  ],
+  "Starfield Technologies, Inc.": [
+   "godaddy.com",
+   "starfieldtech.com"
+  ],
+  "Starfield Technologies, LLC": [
+   "godaddy.com",
+   "starfieldtech.com"
+  ],
+  "StartCom CA": [
+   "startcomca.com",
+   "startssl.com"
+  ],
+  "StartCom Ltd.": [
+   "startcomca.com",
+   "startssl.com",
+   "wosign.com"
+  ],
+  "Strobl Advertising Group GmbH": [
+   "globaltrust.eu"
+  ],
+  "SuperCloudTech Etrust Netspace Inc.": [
+   "wosign.com"
+  ],
+  "SupremeSSL": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Suzhou Qiduo Information Technology Co., Ltd.": [
+   "certum.eu",
+   "certum.pl"
+  ],
+  "Swiss Government PKI": [
+   "admin.ch"
+  ],
+  "SwissSign AG": [
+   "swisssign.com"
+  ],
+  "Symantec Corporation": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "TAIWAN-CA": [
+   "twca.com.tw"
+  ],
+  "TAIWAN-CA Inc.": [
+   "twca.com.tw"
+  ],
+  "TBS INTERNET Ltd": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "TBS INTERNET Ltd.": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "TBS Internet Ltd": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "TI Trust Technologies S.R.L.": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "TK Elevator GmbH": [
+   "globalsign.com"
+  ],
+  "TRUSTCERT TECNOLOGIA E SERVICOS EM CERTIFICACAO DIGITAL LTDA": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "TRUSTCUBES LIMITED": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "TUBITAK Kamu Sertifikasyon Merkezi": [
+   "kamusm.gov.tr"
+  ],
+  "TURNKEY COMMUNICATION SERVICES PUBLIC COMPANY LIMITED": [
+   "nrca.go.th"
+  ],
+  "Tamkeen Technologies": [
+   "ssl.gov.sa"
+  ],
+  "Technische Universitaet Dortmund": [
+   "dfn.de",
+   "pki.dfn.de",
+   "telesec.de"
+  ],
+  "Technische Universitaet Dresden": [
+   "dfn.de",
+   "pki.dfn.de",
+   "telesec.de"
+  ],
+  "Technische Universitaet Ilmenau": [
+   "dfn.de",
+   "pki.dfn.de",
+   "telesec.de"
+  ],
+  "Telecom Italia Trust Technologies S.R.L.": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Telenor Norge AS": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Telia Company AB": [
+   "acme.trust.telia.com",
+   "telia.com",
+   "telia.fi",
+   "telia.se",
+   "trust.telia.com"
+  ],
+  "Telia Finland Oyj": [
+   "acme.trust.telia.com",
+   "telia.com",
+   "telia.fi",
+   "telia.se",
+   "trust.telia.com"
+  ],
+  "TeliaSonera": [
+   "acme.trust.telia.com",
+   "telia.com",
+   "telia.fi",
+   "telia.se",
+   "trust.telia.com"
+  ],
+  "TeliaSonera Finland Oyj": [
+   "acme.trust.telia.com",
+   "telia.com",
+   "telia.fi",
+   "telia.se",
+   "trust.telia.com"
+  ],
+  "Tesla, Inc.": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Thai Digital ID Company Limited": [
+   "nrca.go.th"
+  ],
+  "The HERTZ Corporation": [
+   "globalsign.com"
+  ],
+  "The Trustico Group Ltd": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "The USERTRUST Network": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "The University of Texas Health Science Center at Houston": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "The University of Texas Health Science Center at San Antonio": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "The University of Texas at Arlington": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "The University of Texas at Austin": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "The University of Texas at Dallas": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Thomson Reuters Special Services LLC": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Tianyi Security Technology Co., Ltd.": [
+   "sheca.com"
+  ],
+  "Trafigura PTE Ltd": [
+   "globalsign.com"
+  ],
+  "Trust Italia S.p.A.": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Trust Provider B.V.": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "TrustAsia Technologies Inc.": [
+   "certum.eu",
+   "certum.pl"
+  ],
+  "TrustAsia Technologies, Inc.": [
+   "1and1.digitalcertvalidation.com",
+   "affirmtrust.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "certum.eu",
+   "certum.pl",
+   "comodo.com",
+   "comodoca.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "entrust.net",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "sectigo.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "trust-provider.com",
+   "trustasia.com",
+   "usertrust.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "TrustCor Systems S. de R.L.": [
+   "trustcor.ca"
+  ],
+  "TrustFactory(Pty)Ltd": [
+   "trustfactory.net"
+  ],
+  "TrustSign Certificadora Dig. & Solucoes Seguranca da Inf. Ltda.": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "TuringSign Global SA": [
+   "certifyid.com",
+   "hightrusted.com",
+   "oiste.org",
+   "wisekey.com"
+  ],
+  "TÜV AUSTRIA Group": [
+   "globaltrust.eu"
+  ],
+  "TÜV AUSTRIA SERVICES GMBH": [
+   "globaltrust.eu"
+  ],
+  "UAE Government": [
+   "darkmatter.ae",
+   "desc.gov.ae"
+  ],
+  "UniTrust": [
+   "certum.eu",
+   "certum.pl",
+   "sheca.com"
+  ],
+  "Uniper IT GmbH": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "United Launch Alliance": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "United Launch Alliance, LLC": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "United SSL Deutschland GmbH": [
+   "certum.eu",
+   "certum.pl"
+  ],
+  "University Ecclesiastical Academy of Vella of Ioannina": [
+   "harica.gr"
+  ],
+  "Unizeto Technologies S.A.": [
+   "certum.eu",
+   "certum.pl"
+  ],
+  "VINTEGRIS SL": [
+   "vincasign.net"
+  ],
+  "VINTEGRIS SLU": [
+   "vincasign.net"
+  ],
+  "VISA": [
+   "visa.com"
+  ],
+  "VMware, Inc.": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Valid Certificadora Digital LTDA": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Verein zur Foerderung eines Deutschen Forschungsnetzes e. V.": [
+   "dfn.de",
+   "pki.dfn.de",
+   "telesec.de"
+  ],
+  "Verokey": [
+   "1and1.digitalcertvalidation.com",
+   "affirmtrust.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "entrust.net",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "sectigo.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "trust-provider.com",
+   "usertrust.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Vitalwerks Internet Solutions, LLC": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Volvo Car Corporation AB": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "WIENER LINIEN GmbH & Co KG": [
+   "globaltrust.eu"
+  ],
+  "WISeKey": [
+   "certifyid.com",
+   "hightrusted.com",
+   "oiste.org",
+   "wisekey.com"
+  ],
+  "WebNIC": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "WebNIC (Web Commerce Communications (Singapore) Pte. Ltd.)": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Wells Fargo & Company": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "WhiteSSL, LLC": [
+   "certum.eu",
+   "certum.pl"
+  ],
+  "Wiener ArbeitnehmerInnen Förderungsfonds (waff)": [
+   "globaltrust.eu"
+  ],
+  "WoSign CA Limited": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "certum.eu",
+   "certum.pl",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "wosign.com",
+   "www.digicert.com"
+  ],
+  "WoTrus CA Limited": [
+   "1and1.digitalcertvalidation.com",
+   "affirmtrust.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "certum.eu",
+   "certum.pl",
+   "comodo.com",
+   "comodoca.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "entrust.net",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "sectigo.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "trust-provider.com",
+   "usertrust.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "World Intellectual Property Organization": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "Wuhu Huawei Cloud Computing Technology Co., Ltd.": [
+   "sheca.com"
+  ],
+  "XServer Inc.": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Xin Net Technology Corp.": [
+   "affirmtrust.com",
+   "certum.eu",
+   "certum.pl",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "trustasia.com",
+   "usertrust.com"
+  ],
+  "ZIPAIR Tokyo, K.K.": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "ZONER a.s.": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "ZeroSSL": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "ZeroSSL GmbH": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Zhejiang Huluwa Digital Certification Co., Ltd.": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Zhejiang Xinya Network Technology Co., Ltd.": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Zhongxiong Century Credit Co., Ltd": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Ziwit": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "Ziwit SAS": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "ZoTrus Technology Limited": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "sheca.com",
+   "ssl.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "cPanel, Inc.": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "cPanel, LLC": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "cnWebTrust Inc": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "cyber_Folks S.A.": [
+   "certum.eu",
+   "certum.pl"
+  ],
+  "e-commerce monitoring GmbH": [
+   "globaltrust.eu"
+  ],
+  "eGlobalCustody": [
+   "1and1.digitalcertvalidation.com",
+   "amazon.com",
+   "amazonaws.com",
+   "amazontrust.com",
+   "awstrust.com",
+   "cybertrust.ne.jp",
+   "digicert.com",
+   "digicert.ne.jp",
+   "digitalcertvalidation.com",
+   "geotrust.com",
+   "intermediatecertificate.digitalcertvalidation.com",
+   "quovadisglobal.com",
+   "rapidssl.com",
+   "stratossl.digitalcertvalidation.com",
+   "symantec.com",
+   "thawte.com",
+   "volusion.digitalcertvalidation.com",
+   "www.digicert.com"
+  ],
+  "eMudhra FZCO": [
+   "emsign.com"
+  ],
+  "eMudhra Inc": [
+   "emsign.com"
+  ],
+  "eMudhra Technologies Limited": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "emsign.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "home.pl S.A.": [
+   "certum.eu",
+   "certum.pl"
+  ],
+  "home.pl sp. z o.o.": [
+   "certum.eu",
+   "certum.pl"
+  ],
+  "iTrusChina Co., Ltd.": [
+   "certum.eu",
+   "certum.pl"
+  ],
+  "iTrusChina Co.,Ltd.": [
+   "itrus.cn"
+  ],
+  "iTrust, Inc": [
+   "certum.eu",
+   "certum.pl"
+  ],
+  "iTrust, Inc.": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "trustasia.com",
+   "usertrust.com"
+  ],
+  "nazwa.pl Sp. z o.o.": [
+   "certum.eu",
+   "certum.pl"
+  ],
+  "netart.com sp. z o.o.": [
+   "certum.eu",
+   "certum.pl"
+  ],
+  "sslTrus": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "sheca.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "sslTrus (上海锐成信息科技有限公司)": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "sslTrus Inc.": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "globalsign.com",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "swissns GmbH": [
+   "ssl.com"
+  ],
+  "Česká pošta, s.p.": [
+   "postsignum.cz"
+  ],
+  "上海凭安征信服务有限公司": [
+   "wosign.com"
+  ],
+  "上海锐成信息科技有限公司": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "东方新诚信数字认证中心": [
+   "wosign.com"
+  ],
+  "互联网域名系统北京市工程研究中心有限公司": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "北京中万网络科技有限责任公司": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "北京中科三方网络技术有限公司": [
+   "imtrust.cn",
+   "sheca.com"
+  ],
+  "北京国科云计算技术有限公司": [
+   "sheca.com"
+  ],
+  "北京新网数码信息技术有限公司": [
+   "sheca.com"
+  ],
+  "厦门纳网科技股份有限公司": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "广东堡塔安全技术有限公司": [
+   "affirmtrust.com",
+   "certum.eu",
+   "certum.pl",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "trustasia.com",
+   "usertrust.com"
+  ],
+  "广东时代互联科技有限公司": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "广州市电子签名中心": [
+   "wosign.com"
+  ],
+  "广西苏博云科信息技术有限公司": [
+   "wosign.com"
+  ],
+  "成都数证科技有限公司": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "泰尔认证中心有限公司": [
+   "affirmtrust.com",
+   "certum.eu",
+   "certum.pl",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "福建省数字安全证书管理有限公司": [
+   "affirmtrust.com",
+   "comodo.com",
+   "comodoca.com",
+   "entrust.net",
+   "sectigo.com",
+   "trust-provider.com",
+   "usertrust.com"
+  ],
+  "联通智慧安全科技有限公司": [
+   "sheca.com"
+  ],
+  "行政院": [
+   "gca.nat.gov.tw"
+  ],
+  "赛尔教育科技发展有限公司": [
+   "sheca.com"
+  ]
+ },
+ "rejected": [
+  "N/A",
+  "admin@domain",
+  "master@domain"
+ ]
+}

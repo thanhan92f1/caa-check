@@ -251,5 +251,14 @@ def test_explain_empty_input(
 def test_cas(capsys: pytest.CaptureFixture[str]) -> None:
     code, out, _ = run(["cas"], capsys)
     assert code == EXIT_OK
-    assert "letsencrypt" in out
+    assert "letsencrypt: letsencrypt.org\n" in out
+    assert "AllCAAIdentifiersReportCSVV2" in out
     assert "may be stale" in out
+    code, out, _ = run(["cas", "--all"], capsys)
+    assert code == EXIT_OK
+    assert "Internet Security Research Group: letsencrypt.org\n" in out
+
+
+def test_ca_by_organization_name(capsys: pytest.CaptureFixture[str]) -> None:
+    code, _, _ = run(["check", "example.com", "--ca", "internet security research group"], capsys)
+    assert code == EXIT_OK
