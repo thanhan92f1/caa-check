@@ -125,7 +125,7 @@ def test_record_properties() -> None:
 
 
 def test_record_flags_range() -> None:
-    with pytest.raises(ValueError, match="0..255"):
+    with pytest.raises(ValueError, match=r"0\.\.255"):
         CAARecord(256, "issue", "x")
 
 

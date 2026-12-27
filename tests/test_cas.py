@@ -49,7 +49,8 @@ def test_ca_names_for() -> None:
         ("kitten", "sitting", 3),
         ("letsencrpyt", "letsencrypt", 1),
         ("issue", "isseu", 1),
-        ("ca", "abc", 2),
+        # optimal string alignment: no edits inside a transposed pair
+        ("ca", "abc", 3),
     ],
 )
 def test_edit_distance(a: str, b: str, dist: int) -> None:
