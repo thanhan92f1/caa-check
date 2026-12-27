@@ -1,0 +1,113 @@
+name: Refresh CAA identifiers
+
+# Regenerates src/caa_check/data/ccadb_caa_identifiers.json from the CCADB
+# "CAA Identifiers" report. On a manual or scheduled run, a change is pushed
+# to the branch data/caa-ids-YYYYMM and announced in an issue with a compare
+# link; a maintainer opens the pull request. Pushes to wip/** that touch the
+# generator only run the generation and upload the result as an artifact.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 5 3 * *"
+  push:
+    branches: ["wip/**"]
+    paths:
+      - src/caa_check/ccadb.py
+      - .github/workflows/refresh-caa-ids.yml
+
+permissions:
+  contents: read
+
+concurrency:
+  group: refresh-caa-ids-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  REPORT_URL: https://ccadb.my.salesforce-sites.com/ccadb/AllCAAIdentifiersReportCSVV2
+  DATA_FILE: src/caa_check/data/ccadb_caa_identifiers.json
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.gen.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: python -m pip install -e .
+      - name: Download the CCADB report
+        run: |
+          curl -sSfL --retry 3 --retry-delay 10 -o "$RUNNER_TEMP/ccadb.csv" "$REPORT_URL"
+          wc -c -l "$RUNNER_TEMP/ccadb.csv"
+          head -c 300 "$RUNNER_TEMP/ccadb.csv"; echo
+      - name: Regenerate the data file
+        id: gen
+        run: |
+          python -m caa_check.ccadb "$RUNNER_TEMP/ccadb.csv" "$DATA_FILE"
+          if [ -n "$(git status --porcelain -- "$DATA_FILE")" ]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            git diff --stat -- "$DATA_FILE" || true
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ccadb-caa-identifiers
+          path: ${{ env.DATA_FILE }}
+          if-no-files-found: error
+
+  publish:
+    needs: generate
+    if: needs.generate.outputs.changed == 'true' && github.event_name != 'push'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/download-artifact@v4
+        with:
+          name: ccadb-caa-identifiers
+          path: ${{ runner.temp }}/artifact
+      - name: Push the data branch
+        id: push
+        run: |
+          branch="data/caa-ids-$(date -u +%Y%m)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin "$branch" >/dev/null; then
+            git fetch origin "$branch"
+            git switch -c "$branch" "origin/$branch"
+          else
+            git switch -c "$branch"
+          fi
+          mkdir -p "$(dirname "$DATA_FILE")"
+          cp "$RUNNER_TEMP/artifact/$(basename "$DATA_FILE")" "$DATA_FILE"
+          if [ -z "$(git status --porcelain -- "$DATA_FILE")" ]; then
+            echo "branch already up to date"
+          else
+            git add "$DATA_FILE"
+            git commit -m "Refresh CAA identifiers from CCADB ($(date -u +%Y-%m-%d))"
+            git push origin "$branch"
+          fi
+          echo "branch=$branch" >> "$GITHUB_OUTPUT"
+      - name: Open or update the issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: ${{ steps.push.outputs.branch }}
+        run: |
+          title="CAA identifier data changed: $BRANCH"
+          compare="${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/compare/${GITHUB_REF_NAME}...${BRANCH}"
+          body=$(printf 'The CCADB CAA Identifiers report (%s) differs from %s.\n\nReview the changes: %s\n\nOpen a pull request from `%s` once checked. Run: %s/%s/actions/runs/%s\n' \
+            "$REPORT_URL" "$DATA_FILE" "$compare" "$BRANCH" "$GITHUB_SERVER_URL" "$GITHUB_REPOSITORY" "$GITHUB_RUN_ID")
+          existing=$(gh issue list --state open --search "\"$title\" in:title" --json number --jq '.[0].number // empty')
+          if [ -n "$existing" ]; then
+            gh issue comment "$existing" --body "$body"
+          else
+            gh issue create --title "$title" --body "$body"
+          fi
