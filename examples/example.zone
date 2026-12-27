@@ -1,0 +1,19 @@
+; CAA records for example.com, as they might appear in a zone file.
+$ORIGIN example.com.
+$TTL 3600
+
+; Only Let's Encrypt may issue, and only for one ACME account using DNS-01
+; or TLS-ALPN-01. Google Trust Services may issue without restrictions.
+@       IN CAA 0 issue "letsencrypt.org; accounturi=https://acme-v02.api.letsencrypt.org/acme/acct/123456; validationmethods=dns-01,tls-alpn-01"
+@       IN CAA 0 issue "pki.goog"
+; Nobody may issue wildcard certificates.
+@       IN CAA 0 issuewild ";"
+; Where CAs report refused requests.
+@       IN CAA 0 iodef "mailto:security@example.com"
+
+; www is an alias: its own CAA lookup returns the target's records (none
+; here), so the RRset of example.com applies.
+www     IN CNAME cdn.example.net.
+
+; A sub-zone with its own policy.
+legacy  IN CAA 0 issue "sectigo.com"
