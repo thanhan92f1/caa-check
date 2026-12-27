@@ -3,42 +3,73 @@ from __future__ import annotations
 import pytest
 
 from caa_check.cas import (
-    KNOWN_CAS,
+    ALIASES,
+    CA_ALIASES,
+    COMMON_MISTAKES,
     all_ca_domains,
     ca_names_for,
     edit_distance,
+    known_cas,
+    load_data,
     resolve_ca,
     suggest_ca_domain,
 )
-from caa_check.records import is_issuer_domain_name
 
 
-def test_builtin_identifiers_are_valid_issuer_names() -> None:
-    for domains in KNOWN_CAS.values():
-        assert domains
-        for domain in domains:
-            assert is_issuer_domain_name(domain), domain
-            assert domain == domain.lower()
+def test_aliases_point_at_ccadb_organizations() -> None:
+    organizations = load_data().organizations
+    for name, members in CA_ALIASES.items():
+        assert members, name
+        for org in members:
+            assert org in organizations, f"{name}: {org!r} not in the CCADB data"
+        assert known_cas()[name], name
+    for alias, target in ALIASES.items():
+        assert target in CA_ALIASES, alias
 
 
-def test_well_known_identifiers_present() -> None:
+def test_common_mistakes_point_at_real_identifiers() -> None:
     known = all_ca_domains()
-    for domain in ("letsencrypt.org", "sectigo.com", "digicert.com", "pki.goog"):
-        assert domain in known
+    for typo, target in COMMON_MISTAKES.items():
+        assert target in known, target
+        assert typo not in known, typo
+
+
+@pytest.mark.parametrize(
+    ("name", "domain"),
+    [
+        ("letsencrypt", "letsencrypt.org"),
+        ("google", "pki.goog"),
+        ("sectigo", "sectigo.com"),
+        ("digicert", "digicert.com"),
+        ("globalsign", "globalsign.com"),
+        ("amazon", "amazontrust.com"),
+        ("zerossl", "sectigo.com"),
+    ],
+)
+def test_well_known_identifiers(name: str, domain: str) -> None:
+    assert domain in known_cas()[name]
+    assert domain in resolve_ca(name)
 
 
 def test_resolve_ca() -> None:
     assert resolve_ca("letsencrypt") == ("letsencrypt.org",)
     assert resolve_ca("LE") == ("letsencrypt.org",)
-    assert resolve_ca("zerossl") == KNOWN_CAS["sectigo"]
+    assert resolve_ca("Internet Security Research Group") == ("letsencrypt.org",)
     assert resolve_ca("Ca.Example.NET.") == ("ca.example.net",)
     with pytest.raises(ValueError, match="neither"):
         resolve_ca("not a domain")
 
 
 def test_ca_names_for() -> None:
-    assert ca_names_for("comodoca.com") == ["sectigo"]
+    assert "sectigo" in ca_names_for("comodoca.com")
+    assert ca_names_for("letsencrypt.org") == ["letsencrypt"]
     assert ca_names_for("ca.example.net") == []
+    unaliased = next(
+        d for d in sorted(all_ca_domains()) if not any(d in v for v in known_cas().values())
+    )
+    names = ca_names_for(unaliased)
+    assert 1 <= len(names) <= 3
+    assert all(n in load_data().organizations for n in names)
 
 
 @pytest.mark.parametrize(

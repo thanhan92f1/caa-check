@@ -7,7 +7,7 @@ import sys
 from collections.abc import Callable, Sequence
 
 from caa_check import __version__
-from caa_check.cas import KNOWN_CAS, resolve_ca
+from caa_check.cas import known_cas, load_data, resolve_ca
 from caa_check.discovery import Target, discover, parse_target
 from caa_check.evaluate import Request, Verdict, evaluate, summarize
 from caa_check.lint import Finding, Severity, lint
@@ -116,7 +116,10 @@ def build_parser() -> argparse.ArgumentParser:
     _add_request(explain)
     _add_output(explain)
 
-    sub.add_parser("cas", help="list the built-in CA identifiers")
+    cas = sub.add_parser("cas", help="list the bundled CA identifiers (from the CCADB)")
+    cas.add_argument(
+        "--all", action="store_true", help="list every CCADB organization, not only short names"
+    )
     return parser
 
 
@@ -253,12 +256,15 @@ def _cmd_explain(args: argparse.Namespace) -> int:
     return _evaluation_exit(report)
 
 
-def _cmd_cas() -> int:
-    width = max(len(name) for name in KNOWN_CAS)
-    for name, domains in sorted(KNOWN_CAS.items()):
-        sys.stdout.write(f"{name.ljust(width)}  {' '.join(domains)}\n")
+def _cmd_cas(show_all: bool) -> int:
+    data = load_data()
+    rows = sorted((data.organizations if show_all else known_cas()).items())
+    for name, domains in rows:
+        sys.stdout.write(f"{name}: {' '.join(domains)}\n")
     sys.stdout.write(
-        "\nThis list may be stale; check each CA's CP/CPS for its current CAA identifiers.\n"
+        f"\nSource: CCADB CAA Identifiers report, {data.source}\n"
+        f"Retrieved: {data.retrieved} ({len(data.organizations)} organizations). "
+        "The data may be stale; check each CA's CP/CPS for its current CAA identifiers.\n"
     )
     return EXIT_OK
 
@@ -276,7 +282,7 @@ def main(
             return _cmd_lint(args, factory)
         if args.command == "explain":
             return _cmd_explain(args)
-        return _cmd_cas()
+        return _cmd_cas(args.all)
     except UsageError as exc:
         sys.stderr.write(f"caa-check: error: {exc}\n")
         return EXIT_USAGE
