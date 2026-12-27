@@ -81,3 +81,5 @@ strict = true
 python_version = "3.10"
 files = ["src", "tests"]
 mypy_path = "src"
+# Some dnspython exception helpers (NXDOMAIN.responses, ...) lack annotations.
+untyped_calls_exclude = ["dns"]
